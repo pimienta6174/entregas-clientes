@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Cabina de grabación</title>
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<meta name="claude:search" content="Cabina de grabación guiada para el video de lanzamiento de los cursos de TvetLABS. Cada persona toca su nombre, la página abre la cámara y la guía toma por toma: dónde ubicarse, luz, mirada, expresión, frase para leer, ensayo y grabación. Ambiente de ciudad de neón de noche.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Sora:wght@400;600&display=swap">
+<link rel="stylesheet" href="cabina.css"></head><body>
+<main id="ini">
+ <header><img class="ciu" src="ciudad.webp" alt=""><div class="tit"><h1>Grabemos el video de lanzamiento</h1><p>La cámara le dice dónde ubicarse, cómo mirar y qué decir. Usted solo sigue la guía.</p></div><img class="tb" src="saludo.webp" alt="T-bit saluda"></header>
+ <section class="qui"><h2>¿Quién se graba?</h2><div id="per"></div></section>
+ <section class="pre"><h2>Antes de abrir la cámara</h2><ol>
+  <li><b>Enlace en Chrome,</b> o en Safari si es iPhone. Cuando pregunte, permita la cámara y el micrófono.</li>
+  <li><b>Celular parado, en vertical,</b> recostado contra unos libros y a la altura de sus ojos. Limpie el lente con la camiseta.</li>
+  <li><b>La ventana al frente,</b> nunca detrás. De noche, una lámpara al lado del celular.</li>
+  <li><b>Una pared lisa atrás,</b> a un paso de distancia. La ciudad se pone después.</li>
+  <li><b>Ropa oscura de un solo color,</b> sin rayas ni letreros. La misma en todas sus tomas.</li></ol>
+  <p class="nota" id="nota">Las tomas quedan guardadas en esta página privada y sirven solo para armar el video. Al repetir una, la anterior se borra.</p></section>
+</main>
+<main id="lis" hidden><button class="vol" id="vol">Cambiar de persona</button><h1 id="hola"></h1><div id="cel" hidden></div><p id="cuan"></p><div id="tomas"></div>
+ <section id="env" hidden><h2>Tomas que faltan por subir</h2><p>Están en la carpeta Descargas de su celular, con estos nombres:</p><ul id="arch"></ul><a id="dri" class="btn" hidden>Abrir mi carpeta</a><button id="listas" class="se" hidden>Ya las subí todas</button><p id="sin" class="av" hidden>A este enlace le falta su carpeta. Pídale a Andrés su enlace personal.</p>
+  <p class="nota">No borre nada de su celular hasta que Andrés le confirme que las tomas llegaron.</p></section></main>
+<div id="fic" class="cap" hidden role="dialog" aria-modal="true" aria-labelledby="fn"><button class="x" aria-label="Cerrar">×</button>
+ <div class="cu"><img id="fi" alt=""><div><h2 id="fn"></h2><p class="fra" id="ff"></p></div></div><dl id="fd"></dl><p class="av" id="av" role="status"></p>
+ <div class="bot"><button id="oir" class="se">Oír el ritmo</button><button id="abr">Abrir la cámara</button></div></div>
+<div id="cam" class="cap" hidden role="dialog" aria-modal="true" aria-label="Cámara"><video id="vid" playsinline muted autoplay></video><img id="sil" src="silueta.webp" alt="">
+ <div id="gri" hidden aria-hidden="true"></div><div class="arr"><p id="tex"></p></div><button class="x" aria-label="Cerrar la cámara">×</button><p id="cue" aria-live="assertive"></p>
+ <div class="aba"><p id="ind" role="status"></p><ul id="chk"></ul><div id="bar"><i></i></div><div class="bot"><button id="ens" class="se">Ensayar</button><button id="gra" class="ro">Grabar</button></div></div></div>
+<div id="rev" class="cap" hidden role="dialog" aria-modal="true" aria-label="Revisar la toma"><video id="ver" playsinline controls loop></video><div class="aba"><h2 id="rt"></h2><ul id="rn"></ul><p class="av" id="rs" role="status"></p><div class="bot"><button id="rep" class="se">Repetirla</button><button id="que">Me quedo con esta</button></div></div></div>
+<div id="sub" class="cap" hidden role="dialog" aria-modal="true" aria-labelledby="subt"><h2 id="subt"></h2><p>Ya está en su celular, en Descargas, con este nombre:</p><p class="fra" id="subn"></p><p class="que">El botón abre su carpeta en Drive. Allá verá algo así:</p>
+ <div id="drv" data-p="0" aria-hidden="true"><div class="dt">Mi carpeta<small>Vacía</small></div><span class="mas">+</span><div class="hoja"><span>Carpeta</span><span class="up">Subir</span><span>Escanear</span></div><div class="desc"><small>Descargas</small><span id="dfile"></span><em>otro archivo</em></div></div>
+ <p id="dice" role="status"></p><div id="dps"><button aria-label="Paso 1"></button><button aria-label="Paso 2"></button><button aria-label="Paso 3"></button></div><p class="nota">Espere a que termine de subir y vuelva a esta página.</p>
+ <div class="pila"><button id="subsi" hidden>Ya la subí, seguir</button><a id="suba" class="btn"></a><button id="subno" class="lin" hidden>Drive no abre: seguir y subirla después</button><button id="subg" class="lin" hidden>No encuentro el archivo: guardarlo otra vez</button></div></div>
+<div id="dire" class="cap" hidden role="dialog" aria-modal="true" aria-labelledby="dirt"><h2 id="dirt" role="status"></h2><p id="dirp"></p><p class="fra" id="dirn"></p><div class="barra"><i id="dirb"></i></div>
+ <div class="pila"><button id="dirsi" hidden>Seguir</button><button id="dirre" hidden>Intentar otra vez</button><label id="dirf" class="btn" hidden>Escoger el archivo<input id="diri" type="file" accept="video/*"></label><button id="dirno" class="lin" hidden>Seguir y subirla después</button></div></div>
+<script src="envio.js"></script><script src="tomas.js"></script><script src="cabina.js"></script></body></html>
